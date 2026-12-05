@@ -1,3 +1,6 @@
-# set(INCLUDE_ROOT "${PROJECT_SOURCE_DIR}/include")
+set(INCLUDE_ROOT "${PROJECT_SOURCE_DIR}/include/plank/math")
 
-target_sources(plank PRIVATE include/Vector3.hpp)
+target_sources(plank
+    PRIVATE
+        ${INCLUDE_ROOT}/Vector3.hpp
+)

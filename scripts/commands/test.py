@@ -20,4 +20,4 @@ def run(
     platform = get_current_platform()
 
     if platform == Platforms.WINDOWS:
-        run_command([f"./{BUILD_DIRECTORY}/tests/unit_tests.exe"])
+        run_command([f"./{BUILD_DIRECTORY}/unittests/unit_tests.exe"])
