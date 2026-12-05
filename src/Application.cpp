@@ -1,6 +1,9 @@
-#include "plank/graphics/Renderer.hpp"
 #include "plank/math/Vector3.hpp"
 
-#include <iostream>
+#include <print>
 
-int main() { return 0; }
+int main() {
+    plank::math::Vector3 v(4, 4, 5);
+    std::println("Points x: {}, y: {}, z: {}.", v.x(), v.y(), v.z());
+    return 0;
+}
