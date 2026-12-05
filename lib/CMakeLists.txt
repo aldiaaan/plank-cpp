@@ -9,4 +9,4 @@ target_include_directories(
 set_target_properties(plank PROPERTIES LINKER_LANGUAGE CXX)
 
 add_subdirectory(Math)
-add_subdirectory(Graphics)
+# add_subdirectory(Graphics)
