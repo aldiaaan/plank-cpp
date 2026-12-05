@@ -6,3 +6,6 @@ format:
 
 cli *args:
     @uv run python -m scripts {{ args }}
+
+watch:
+    just cli watch "lib/game/**/*.cpp" -i 0.2
