@@ -41,7 +41,6 @@ Makefile
 *.exe
 *.out
 
-.vscode/
 .idea/
 *.swp
 *.swo
